@@ -1,0 +1,12 @@
+name: 'AI QA Agent'
+description: 'AI-assisted generation of Playwright tests from acceptance criteria'
+inputs:
+  openai-api-key:
+    description: 'OpenAI API Key'
+    required: true
+  schema-path:
+    description: 'Path to the .ai-qa.yml configuration file'
+    default: '.ai-qa.yml'
+runs:
+  using: 'node20'
+  main: 'dist/index.js'

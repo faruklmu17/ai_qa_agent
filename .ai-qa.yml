@@ -1,0 +1,13 @@
+# AI QA Agent Configuration
+# This file defines the rules and patterns for AI-assisted test generation.
+
+patterns:
+  - "**/*.md"
+  - "acceptance/*.md"
+
+rules:
+  - "Prefer getByRole"
+  - "Prefer getByLabel"
+  - "Prefer getByTestId"
+  - "No XPath"
+  - "No complex CSS selectors"
